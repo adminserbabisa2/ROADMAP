@@ -1,0 +1,170 @@
+📅 Minggu 1: Aritmetika, Tipe Data & Logika Boolean
+[ ] Hari 1: Struktur Dasar Program, Output & Variabel
+
+Materi: Struktur main(), std::cout, std::endl, tipe data (int, double, char, std::string, bool).
+
+File: week-01-logic-and-basics/day01_variables.cpp
+
+Prompt AI: Saya belajar C++ Hari 1 (Struktur dasar, cout, variabel int/double/string/bool). Jelaskan konsepnya secara singkat dengan contoh kode, lalu beri 3 soal latihan praktik untuk saya tulis sendiri.
+
+[ ] Hari 2: Input Pengguna & Operator Aritmetika Dasar
+
+Materi: std::cin, operator +, -, *, /, pembagian bilangan bulat vs desimal, prioritas operator.
+
+File: week-01-logic-and-basics/day02_arithmetic.cpp
+
+Prompt AI: Saya belajar C++ Hari 2 (cin, operator aritmetika +, -, *, /, dan perbedaan pembagian int vs double). Beri penjelasan singkat beserta jebakan umumnya, lalu beri 3 studi kasus latihan.
+
+[ ] Hari 3: Operator Modulo (%) & Trik Bilangan
+
+Materi: Sisa hasil bagi (%), cek ganjil/genap, cek kelipatan, ekstraksi digit angka.
+
+File: week-01-logic-and-basics/day03_modulo.cpp
+
+Prompt AI: Saya belajar C++ Hari 3 tentang operator Modulo (%). Jelaskan fungsi modulo di pemrograman dengan contoh nyata, lalu beri 3 soal latihan bertahap dari mudah ke menengah.
+
+[ ] Hari 4: Operator Perbandingan & Logika Boolean
+
+Materi: ==, !=, >, <, >=, <=, operator logika && (AND), || (OR), ! (NOT), Tabel Kebenaran.
+
+File: week-01-logic-and-basics/day04_boolean_logic.cpp
+
+Prompt AI: Saya belajar C++ Hari 4 tentang Logika Informatika (operator perbandingan dan Boolean &&, ||, !, serta tabel kebenaran). Beri ringkasan dan 5 kuis tebak hasil true/false.
+
+[ ] Hari 5: Hukum De Morgan & Penyederhanaan Logika
+
+Materi: Membalik kondisi negatif !(A && B) menjadi (!A || !B), menyederhanakan ekspresi boolean.
+
+File: week-01-logic-and-basics/day05_demorgan.cpp
+
+Prompt AI: Saya belajar Hari 5 tentang Hukum De Morgan dalam logika pemrograman C++. Jelaskan dengan contoh kode if yang salah vs yang benar, lalu beri 4 soal menyederhanakan kondisi boolean.
+
+[ ] Hari 6: Percabangan Dasar (if, else if, else)
+
+Materi: Alur pengambilan keputusan satu syarat, dua syarat, dan banyak cabang.
+
+File: week-01-logic-and-basics/day06_conditionals.cpp
+
+Prompt AI: Saya belajar C++ Hari 6 tentang percabangan if, else if, dan else. Jelaskan aturan alurnya dan beri 3 proyek mini latihan percabangan.
+
+[ ] Hari 7: Review & Mini Project Minggu 1 (Simulasi ATM / Kasir)
+
+Materi: Gabungan input, aritmetika, modulo, dan percabangan.
+
+File: week-01-logic-and-basics/day07_mini_project_atm.cpp
+
+Prompt AI: Hari 7 Review Minggu 1 C++ (variabel, aritmetika, modulo, boolean, if-else). Beri saya 1 studi kasus mini-project lengkap dengan aturan syaratnya untuk saya koding dari nol, lalu evaluasi kode saya.
+
+📅 Minggu 2: Perulangan (Looping) & Logika Bertingkat
+[ ] Hari 8: Percabangan Bersarang (Nested If) & Switch-Case
+
+Materi: if di dalam if, penggunaan switch-case dan break.
+
+File: week-02-loops-and-control/day08_nested_if_switch.cpp
+
+Prompt AI: Saya belajar C++ Hari 8 tentang Nested If dan Switch-Case. Jelaskan kapan pakai masing-masing, lalu beri 3 soal latihan studi kasus.
+
+[ ] Hari 9: Perulangan while & do-while
+
+Materi: Loop berbasis kondisi, mencegah infinite loop, perbedaan while vs do-while.
+
+File: week-02-loops-and-control/day09_while_dowhile.cpp
+
+Prompt AI: Saya belajar C++ Hari 9 tentang perulangan while dan do-while di C++. Jelaskan perbedaannya dengan contoh kode, lalu beri 3 latihan praktik.
+
+[ ] Hari 10: Perulangan for & Akumulator
+
+Materi: Struktur for (init; condition; update), pola counter dan accumulator.
+
+File: week-02-loops-and-control/day10_for_accumulator.cpp
+
+Prompt AI: Saya belajar C++ Hari 10 tentang perulangan for, counter, dan accumulator. Jelaskan cara kerjanya langkah demi langkah dan beri 3 soal latihan perhitungan deret.
+
+[ ] Hari 11: Kontrol Loop (break & continue)
+
+Materi: Menghentikan loop lebih awal dan melewati iterasi tertentu.
+
+File: week-02-loops-and-control/day11_break_continue.cpp
+
+Prompt AI: Saya belajar C++ Hari 11 tentang break dan continue di dalam loop. Beri contoh kasus nyata kapan keduanya dipakai dan 3 soal latihan.
+
+[ ] Hari 12: Kombinasi Loop + If (Filter & Agregasi Data)
+
+Materi: Mencari nilai ekstrem dan menghitung total data berdasarkan syarat tertentu.
+
+File: week-02-loops-and-control/day12_loop_filter.cpp
+
+Prompt AI: Saya belajar C++ Hari 12 tentang menggabungkan perulangan (for/while) dengan percabangan (if) untuk memfilter data. Beri 3 soal latihan problem solving.
+
+[ ] Hari 13: Perulangan Bersarang (Nested Loop)
+
+Materi: Loop di dalam loop, melacak variabel baris (i) dan kolom (j).
+
+File: week-02-loops-and-control/day13_nested_loop.cpp
+
+Prompt AI: Saya belajar C++ Hari 13 tentang Nested Loop (loop di dalam loop). Jelaskan cara membaca alur baris (i) dan kolom (j) secara visual, lalu beri 3 soal latihan pola/tabel.
+
+[ ] Hari 14: Review & Mini Project Minggu 2 (Pelacak Tabungan CLI)
+
+Materi: Menu berulang, validasi input, dan kalkulasi akumulatif.
+
+File: week-02-loops-and-control/day14_mini_project_tracker.cpp
+
+Prompt AI: Hari 14 Review Minggu 2 C++ (if-else, while, for, break/continue). Beri saya 1 spesifikasi mini-project aplikasi terminal untuk saya bangun sendiri, lalu periksa hasil kode saya.
+
+📅 Minggu 3: Array Dasar, Fungsi & Problem Solving
+[ ] Hari 15: Pengenalan Array 1 Dimensi
+
+Materi: Menyimpan kumpulan data sejenis, indeks dari 0, akses & modifikasi elemen.
+
+File: week-03-arrays-and-functions/day15_array_1d.cpp
+
+Prompt AI: Saya belajar C++ Hari 15 tentang Array 1 Dimensi dasar. Jelaskan konsep indeks mulai dari 0 dan jebakan out-of-bounds, lalu beri 3 latihan dasar array.
+
+[ ] Hari 16: Operasi Dasar pada Array (Searching & Statistik)
+
+Materi: Nilai max, min, total, rata-rata, dan Linear Search.
+
+File: week-03-arrays-and-functions/day16_array_search_stats.cpp
+
+Prompt AI: Saya belajar C++ Hari 16 tentang mencari nilai max, min, rata-rata, dan pencarian data (linear search) pada Array. Beri contoh kode dan 3 soal latihan.
+
+[ ] Hari 17: String sebagai Array Karakter
+
+Materi: Manipulasi std::string dasar (.length(), iterasi per karakter).
+
+File: week-03-arrays-and-functions/day17_strings.cpp
+
+Prompt AI: Saya belajar C++ Hari 17 tentang manipulasi String dasar (panjang string, loop tiap karakter). Beri penjelasan dan 3 soal latihan validasi teks.
+
+[ ] Hari 18: Pengenalan Fungsi (void & return)
+
+Materi: Modularisasi kode, parameter input, nilai kembalian (return).
+
+File: week-03-arrays-and-functions/day18_functions.cpp
+
+Prompt AI: Saya belajar C++ Hari 18 tentang Fungsi (void vs return value dan parameter) di C++. Jelaskan manfaatnya agar kode rapi, lalu beri 3 soal latihan membuat fungsi.
+
+[ ] Hari 19: Scope Variabel & Pass by Value vs Reference (&)
+
+Materi: Variabel lokal vs global, mengubah variabel asli lewat referensi (&).
+
+File: week-03-arrays-and-functions/day19_scope_reference.cpp
+
+Prompt AI: Saya belajar C++ Hari 19 tentang Scope variabel dan perbedaan Pass by Value vs Pass by Reference (&). Jelaskan secara sederhana dengan contoh, lalu beri 3 latihan.
+
+[ ] Hari 20: Kompleksitas Logika & Debugging Mandiri
+
+Materi: Melacak logical error baris demi baris dan menangani edge cases.
+
+File: week-03-arrays-and-functions/day20_debugging.cpp
+
+Prompt AI: Saya belajar Hari 20 tentang Debugging dan Edge Cases di C++. Beri saya 3 kode C++ yang bisa di-compile tapi hasil logikanya salah, minta saya menemukan dan memperbaikinya.
+
+[ ] Hari 21: Final Capstone Project (Aplikasi Manajemen Tabungan CLI)
+
+Materi: Menggabungkan variabel, logika boolean, percabangan, loop, array, dan fungsi.
+
+File: week-03-arrays-and-functions/day21_final_capstone.cpp
+
+Prompt AI: Hari 21 Final Project Fondasi C++. Beri saya blueprint proyek akhir yang menggabungkan variabel, logika boolean, loop, array, dan fungsi. Setelah saya kirim kodenya, lakukan code review seperti dosen pemrograman.
